@@ -2,10 +2,6 @@
 
 一个纯 Java 写的极简番茄钟：圆形进度环倒计时、自定义专注时长、每轮结束落库并弹通知，历史记录用 RecyclerView 展示，数据用 Room 存本地 SQLite。
 
-![浅色界面](screenshot/main.png)
-
-![深色界面](screenshot/dark.png)
-
 ## 功能
 
 - 圆环倒计时：自定义 View 绘制进度弧 + 剩余时间，200ms 刷新一次
