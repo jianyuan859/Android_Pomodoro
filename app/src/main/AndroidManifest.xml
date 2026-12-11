@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  AndroidManifest.xml —— 应用清单，系统通过它知道：
+  包名、入口 Activity、需要哪些权限、支持哪些设备。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 通知权限：Android 13（API 33）起发送通知必须动态申请 -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- 震动，用于计时结束时提醒 -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PomodoroDemo">
+
+        <!-- exported=true 且带 LAUNCHER，表示这是桌面图标点开的入口
+             竖屏锁定写在 MainActivity.onCreate 里，避免清单属性在 Android 16 大屏被忽略的警告 -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

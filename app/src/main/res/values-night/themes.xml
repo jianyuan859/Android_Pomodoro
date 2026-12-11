@@ -1,0 +1,9 @@
+<resources>
+    <!-- 深色主题：同名 style，resources 按 night 限定符自动覆盖 -->
+    <style name="Theme.PomodoroDemo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#818CF8</item>
+        <item name="colorSecondary">#A5B4FC</item>
+        <item name="android:statusBarColor">#0B1220</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

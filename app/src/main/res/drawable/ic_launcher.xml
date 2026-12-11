@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 应用图标：vector 矢量图，比 PNG 小、任意分辨率不糊 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M0,0h48v48h-48z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,10a14,14 0 1,1 -0.01,0z" />
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M24,16a8,8 0 1,1 -0.01,0z" />
+</vector>
